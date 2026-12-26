@@ -1,7 +1,9 @@
 streamlit
-pandas
-numpy
+streamlit-js-eval
 joblib
-scikit-learn
-plotly
+matplotlib
+pandas
+shap
 reportlab
+scikit-learn
+twilio
