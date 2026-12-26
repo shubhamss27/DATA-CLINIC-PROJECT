@@ -5,5 +5,5 @@ matplotlib
 pandas
 shap
 reportlab
-scikit-learn
+scikit-learn==1.9.1
 twilio
