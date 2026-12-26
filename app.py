@@ -413,7 +413,7 @@ st.markdown(
 # PATHS
 # ==========================================================
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "cardiac_arrest_model_patient_level.pkl"
+MODEL_PATH = BASE_DIR / "cardiac_arrest_model_patient_level.pkl"
 HISTORY_DIR = BASE_DIR / "history"
 REPORT_DIR = BASE_DIR / "reports"
 GRAPH_DIR = BASE_DIR / "graphs"
